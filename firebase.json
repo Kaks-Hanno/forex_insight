@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"kaks-auth","appId":"1:859278532367:android:3f6b260230656d1ad0a87a","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"kaks-auth","configurations":{"android":"1:859278532367:android:3f6b260230656d1ad0a87a","ios":"1:859278532367:ios:14baa4812ea41e89d0a87a"}}}}}}

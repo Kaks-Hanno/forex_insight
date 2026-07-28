@@ -1,0 +1,230 @@
+{
+  "project_info": {
+    "project_number": "859278532367",
+    "project_id": "kaks-auth",
+    "storage_bucket": "kaks-auth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:859278532367:android:5b25c69c324eea80d0a87a",
+        "android_client_info": {
+          "package_name": "com.example.blade"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "859278532367-mm3jesuenjn97ctnu1s33upj7pdaq5vd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.blade",
+            "certificate_hash": "4659a47b197f42a27b57609af15a29c623d5d9a0"
+          }
+        },
+        {
+          "client_id": "859278532367-a4qau0qhpf91q0pbdqkhqf75ipe0emb6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg7ejvNBlFDPMmVYPW6FNUNAUAXWPCZ-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "859278532367-a4qau0qhpf91q0pbdqkhqf75ipe0emb6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "859278532367-0rhi7u7ag1a5d46avrf26sodgq6jfnsc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.forexInsight"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:859278532367:android:3f6b260230656d1ad0a87a",
+        "android_client_info": {
+          "package_name": "com.example.forex_insight"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "859278532367-8r5k60priuf6ld507ko2nduqdtus10hj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.forex_insight",
+            "certificate_hash": "6b7829a0c33d28d362ced4aca60e837ab583fb72"
+          }
+        },
+        {
+          "client_id": "859278532367-asrbd5v20p6amolbasfumj6pjeoh9eiu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.forex_insight",
+            "certificate_hash": "99dcb0c6aa24ed0d9cdaabf77d9ded8086fbe859"
+          }
+        },
+        {
+          "client_id": "859278532367-skglg0ofiu2dfn6vpu78pspi3btsar1e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.forex_insight",
+            "certificate_hash": "4659a47b197f42a27b57609af15a29c623d5d9a0"
+          }
+        },
+        {
+          "client_id": "859278532367-a4qau0qhpf91q0pbdqkhqf75ipe0emb6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg7ejvNBlFDPMmVYPW6FNUNAUAXWPCZ-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "859278532367-a4qau0qhpf91q0pbdqkhqf75ipe0emb6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "859278532367-0rhi7u7ag1a5d46avrf26sodgq6jfnsc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.forexInsight"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:859278532367:android:534c130695a6f2dbd0a87a",
+        "android_client_info": {
+          "package_name": "com.example.stud_eff"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "859278532367-a4qau0qhpf91q0pbdqkhqf75ipe0emb6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg7ejvNBlFDPMmVYPW6FNUNAUAXWPCZ-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "859278532367-a4qau0qhpf91q0pbdqkhqf75ipe0emb6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "859278532367-0rhi7u7ag1a5d46avrf26sodgq6jfnsc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.forexInsight"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:859278532367:android:06c06bcc7152e5f7d0a87a",
+        "android_client_info": {
+          "package_name": "com.example.study_mind"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "859278532367-a4qau0qhpf91q0pbdqkhqf75ipe0emb6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg7ejvNBlFDPMmVYPW6FNUNAUAXWPCZ-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "859278532367-a4qau0qhpf91q0pbdqkhqf75ipe0emb6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "859278532367-0rhi7u7ag1a5d46avrf26sodgq6jfnsc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.forexInsight"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:859278532367:android:ef925e926a748f33d0a87a",
+        "android_client_info": {
+          "package_name": "com.kaks.forex_insight"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "859278532367-kurk8n2vn3g67ii935j60qta9gn204id.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kaks.forex_insight",
+            "certificate_hash": "4659a47b197f42a27b57609af15a29c623d5d9a0"
+          }
+        },
+        {
+          "client_id": "859278532367-a4qau0qhpf91q0pbdqkhqf75ipe0emb6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg7ejvNBlFDPMmVYPW6FNUNAUAXWPCZ-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "859278532367-a4qau0qhpf91q0pbdqkhqf75ipe0emb6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "859278532367-0rhi7u7ag1a5d46avrf26sodgq6jfnsc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.forexInsight"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
